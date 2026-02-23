@@ -1,0 +1,7 @@
+click
+python-dotenv
+anthropic
+beautifulsoup4
+googlesearch-python
+requests
+dnspython
